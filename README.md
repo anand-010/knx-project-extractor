@@ -1,5 +1,9 @@
 # KNX Converter
 
+**[⬇️ Download the Latest Release (.exe)](https://github.com/anand-010/knx-project-extractor/releases/download/v1/gui_knxproj_to_knxprod.exe)**
+
+![Application Screenshot](Screenshot%202026-06-27%20100007.png)
+
 KNX Converter is a standalone Python application that allows you to easily convert `.knxproj` project files into `.knxprod` product files. It provides both a command-line interface and a user-friendly Graphical User Interface (GUI).
 
 ## Features
